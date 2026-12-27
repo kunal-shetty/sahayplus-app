@@ -2,7 +2,7 @@
 
 An early Android wrapper for the Sahay+ web app. It loads the site in a WebView and listens for a phone shake.
 
-> This version has been replaced by the native Android app in [sahayPlus](https://github.com/kunal-shetty/sahayPlus).
+> This version has been replaced by the native Android app in [sahay-plus](https://github.com/kunal-shetty/sahay-plus).
 
 ## Features
 
